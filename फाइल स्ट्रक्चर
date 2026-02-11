@@ -1,0 +1,20 @@
+shop_management/
+│
+├── main.py
+├── shop_management.db
+├── license.lic
+│
+├── database/
+│   └── db_manager.py
+│
+└── modules/
+    ├── __init__.py
+    ├── license_manager.py
+    ├── login_window.py
+    ├── dashboard.py
+    ├── sales.py
+    ├── purchases.py
+    ├── stock.py
+    ├── accounts.py
+    ├── reports.py
+    └── settings.py
